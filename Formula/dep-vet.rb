@@ -1,26 +1,26 @@
 class DepVet < Formula
   desc "Check a dependency's risk before it enters your lockfile"
   homepage "https://github.com/nassih-yassine/Dep-Vet"
-  version "1.0.0"
+  version "1.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.0.0/dep-vet-aarch64-apple-darwin.tar.xz"
-      sha256 "a9af8cd1ddeb4b0bbea529b849f0fa036c57666189cdc484d78a7c70b3731afd"
+      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.1.1/dep-vet-aarch64-apple-darwin.tar.xz"
+      sha256 "81d0585bd8c98c36cc6f2ecd6b2ad68e688ddcb0a78576b4400927a7f26e3175"
     else
-      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.0.0/dep-vet-x86_64-apple-darwin.tar.xz"
-      sha256 "3fffbecb8e07cf9470cf9297f068125c9c78e094cb8bf9038f61fd7732f3218f"
+      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.1.1/dep-vet-x86_64-apple-darwin.tar.xz"
+      sha256 "75dcb49021258b9bd14d918343e2104b26fe791f8c4f1a70c2a3cff1e6881cd8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.0.0/dep-vet-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "9a2078c6f31be7359a6d8afab301fb18f1f06c077d3aafdf27ac03c4ce42fa79"
+      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.1.1/dep-vet-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "b44b1a2ef84f598cf6a5994596d2932e25c075bd523a51c5d7cabebd1a8b270e"
     else
-      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.0.0/dep-vet-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "9e57cf353fca86f473fe61520b808b8452d9e31431dce21e99842334c8e3a754"
+      url "https://github.com/nassih-yassine/Dep-Vet/releases/download/v1.1.1/dep-vet-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "0d790191812615e41910858192a78ff9d144ae156d73c5d43611bf846ed7be38"
     end
   end
 
@@ -34,6 +34,6 @@ class DepVet < Formula
   end
 
   test do
-    assert_match "dep-vet 1.0.0", shell_output("#{bin}/dep-vet --version")
+    assert_match "dep-vet 1.1.1", shell_output("#{bin}/dep-vet --version")
   end
 end
